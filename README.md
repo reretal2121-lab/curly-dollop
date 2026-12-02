@@ -1,2 +1,2 @@
 # curly-dollop
-Projekt numer jeden 
+Projekt numer 
